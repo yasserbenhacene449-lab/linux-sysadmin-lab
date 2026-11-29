@@ -33,3 +33,7 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 
 ### 🗓️ Week 7: Modifying Users and Groups (usermod)
 * 📁 [Week 07 Documentation & Labs](./week-07)
+
+  ### 📅 Week 8: Managing Local Groups (`groupadd`, `newgrp`, `chown`)
+  
+* 📁 [Week 08 Documentation & Labs](./week-08)
