@@ -30,3 +30,6 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 
 ### 🗓️ Week 6: Creating Users from the Command Line
 * 📁 [Week 06 Documentation & Labs](./week-06)
+
+### 🗓️ Week 7: Modifying Users and Groups (usermod)
+* 📁 [Week 07 Documentation & Labs](./week-07)
