@@ -36,4 +36,6 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 
   ### 📅 Week 8: Managing Local Groups (`groupadd`, `newgrp`, `chown`)
   
-* 📁 [Week 08 Documentation & Labs](./week-08)
+
+  ### 🗓️ Week 9: Core Commands (Processes, Network, Files)
+* 📁 [Week 09 Documentation & Labs](./week-08)
