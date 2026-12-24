@@ -90,7 +90,7 @@ Learn commands to inspect processes and network connections, work with text file
 
 ---
 
-## 🧪 My Practice (fill in with my own VM results)
+## 🧪 My Practice
 
 ```bash
 # processes
