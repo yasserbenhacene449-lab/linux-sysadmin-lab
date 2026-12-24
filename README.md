@@ -34,8 +34,8 @@ Welcome to my daily learning log. This repository is dedicated to documenting my
 ### 🗓️ Week 7: Modifying Users and Groups (usermod)
 * 📁 [Week 07 Documentation & Labs](./week-07)
 
-  ### 📅 Week 8: Managing Local Groups (`groupadd`, `newgrp`, `chown`)
-  
+### 📅 Week 8: Managing Local Groups (`groupadd`, `newgrp`, `chown`)
+* 📁 [Week 08 Documentation & Labs](./week-08)
 
-  ### 🗓️ Week 9: Core Commands (Processes, Network, Files)
-* 📁 [Week 09 Documentation & Labs](./week-08)
+### 🗓️ Week 9: Core Commands (Processes, Network, Files)
+* 📁 Planned
