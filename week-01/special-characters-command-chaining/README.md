@@ -24,7 +24,7 @@ Every command ends with an **exit status**: `0` = success, non-zero = failure (f
 |---|---|---|
 | `;` | Run both, always | Second command runs no matter what happened to the first. |
 | `&&` | AND — run second only if first **succeeds** | "Do B only if A worked." |
-| `||` | OR — run second only if first **fails** | "If A failed, try B instead." |
+| `\|\|` | OR — run second only if first **fails** | "If A failed, try B instead." |
 
 ### Examples observed in the lesson
 
