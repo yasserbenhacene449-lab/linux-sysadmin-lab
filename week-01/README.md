@@ -90,3 +90,8 @@ To view the contents of the restricted `/root` directory as a normal user using 
 
 ```bash
 sudo ls /root
+
+---
+
+### 📘 Study Notes (2026-12-29): Special Characters — Command Chaining
+* [Special Characters (`;`, `&&`, `||`) — study notes, hands-on practice pending](./special-characters-command-chaining/)
