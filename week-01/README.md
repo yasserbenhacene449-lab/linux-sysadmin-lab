@@ -90,8 +90,12 @@ To view the contents of the restricted `/root` directory as a normal user using 
 
 ```bash
 sudo ls /root
+```
 
 ---
 
 ### 📘 Study Notes (2026-12-29): Special Characters — Command Chaining
 * [Special Characters (`;`, `&&`, `||`) — study notes, hands-on practice pending](./special-characters-command-chaining/)
+
+### 🧪 Hands-On Lab (2026-12-30): Environment Variables
+* [Environment Variables (`$HOME`, `$USER`, `$SHELL`, `$PATH`) — terminal lab with evidence, including the `$Home` case-sensitivity fault](./environment-variables/)
